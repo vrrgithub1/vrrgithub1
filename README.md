@@ -40,3 +40,8 @@ Through **VR Data & AI Consulting**, I build open-source, regulatory-grade banki
 | **Explainable Credit & Security** | [credit-xai-governance](https://github.com/vrrgithub1/credit-xai-governance) | SHAP fair-lending explainability, algorithmic red-teaming & behavioral guardrails |
 | **Quantitative Alpha & Risk** | [quant-vault-ai](https://github.com/vrrgithub1/quant-vault-ai) | Data Vault 2.0 PIT feature store, PostgreSQL/pgvector, XGBoost & FastAPI/Streamlit |
 | **Streaming & Pipeline DQ** | [realtime-data-vault-engine](https://github.com/vrrgithub1/realtime-data-vault-engine) / [auditable-data-pipeline-governance](https://github.com/vrrgithub1/auditable-data-pipeline-governance) | Real-time trade event ingestion, Great Expectations & Evidently AI drift circuit breakers |
+
+### Connect
+- LinkedIn: linkedin.com/in/venkat-rajadurai-49a682163
+- Advisory & Leadership: Open to Executive Director, Head of Data/AI Governance, and Principal Architect roles as well as Principal Advisory / SOW engagements via VR Data & AI Consulting.
+ 
