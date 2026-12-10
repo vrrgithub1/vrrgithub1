@@ -1,1 +1,39 @@
 ### Venkat Rajadurai — Executive Director & Principal Data/AI Architect
+**Banking AI Governance (NIST AI RMF, SR 11-7, EU AI Act) • Databricks Unity Catalog • Snowflake • Data Vault 2.0**
+
+21+ years designing, modernizing, and operating Tier-1 investment banking data ecosystems across **Credit Suisse** and **UBS** — including a **110TB+ enterprise data warehouse**, **6,000+ daily production jobs**, and the **UBS–Credit Suisse merger data integration (1M+ legal-entity records, ~$3M TCO reduction)**.
+
+Through **VR Data & AI Consulting**, I build open-source, regulatory-grade banking control planes bridging **BCBS 239 / SOX lineage** with **Model Risk Management (SR 11-7) and Agentic AI Governance**.
+
+---
+
+### Enterprise Financial Data & AI Governance Reference Architecture
+
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 1. AUDITABLE INGESTION & HISTORIZATION (BCBS 239 / SOX / KYC Lineage)       │
+│    • databricks-data-vault-engine   → Medallion + Data Vault 2.0 + PIT      │
+│    • realtime-data-vault-engine     → Streaming Trade Ingestion + dbt       │
+│    • auditable-data-pipeline-gov    → Great Expectations + Drift Gates      │
+└──────────────────────────────────────┬──────────────────────────────────────┘
+                                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 2. METADATA-DRIVEN POLICY & ACCESS CONTROL PLANE (Unity Catalog)            │
+│    • ai-governance-control-tower    → Zero-Trust RLS/Masking & Telemetry    │
+│    • Agentic MRM Lifecycle Plane    → SR 11-7 / NIST AI RMF Risk Tiering    │
+└──────────────────────────────────────┬──────────────────────────────────────┘
+                                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 3. MODEL EXPLAINABILITY, RED-TEAMING & QUANTITATIVE INTEGRITY               │
+│    • credit-xai-governance          → SHAP Explainability & AI Firewall     │
+│    • quant-vault-ai                 → Point-in-Time Vector + ML Alpha       │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+### Flagship Open-Source Control Planes
+
+
+| **Pillar** | **Repository** | **Core Stack & Regulatory Controls** |
+| --- | --- | --- |
+| **AI & Agentic Governance** | [ai-governance-control-tower](https://github.com/vrrgithub1/ai-governance-control-tower) | Azure Databricks, Unity Catalog RLS/Column Masking, NIST AI RMF, SR 11-7 & EU AI Act telemetry |
+
