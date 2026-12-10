@@ -36,4 +36,7 @@ Through **VR Data & AI Consulting**, I build open-source, regulatory-grade banki
 | **Pillar** | **Repository** | **Core Stack & Regulatory Controls** |
 | ---- | ---- | ---- |
 | **AI & Agentic Governance** | [ai-governance-control-tower](https://github.com/vrrgithub1/ai-governance-control-tower) | Azure Databricks, Unity Catalog RLS/Column Masking, NIST AI RMF, SR 11-7 & EU AI Act telemetry |
-
+| **Core Banking Data Vault** | [databricks-data-vault-engine](https://github.com/vrrgithub1/databricks-data-vault-engine) | Delta Lake, dbt Core, AutomateDV, Hubs/Links/Satellites, PIT tables & BCBS 239 lineage |
+| **Explainable Credit & Security** | [credit-xai-governance](https://github.com/vrrgithub1/credit-xai-governance) | SHAP fair-lending explainability, algorithmic red-teaming & behavioral guardrails |
+| **Quantitative Alpha & Risk** | [quant-vault-ai](https://github.com/vrrgithub1/quant-vault-ai) | Data Vault 2.0 PIT feature store, PostgreSQL/pgvector, XGBoost & FastAPI/Streamlit |
+| **Streaming & Pipeline DQ** | [quant-vault-ai]() | Real-time trade event ingestion, Great Expectations & Evidently AI drift circuit breakerst |
