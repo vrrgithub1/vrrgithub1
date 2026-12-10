@@ -34,6 +34,6 @@ Through **VR Data & AI Consulting**, I build open-source, regulatory-grade banki
 
 
 | **Pillar** | **Repository** | **Core Stack & Regulatory Controls** |
-| --- | --- | --- |
+| ---- | ---- | ---- |
 | **AI & Agentic Governance** | [ai-governance-control-tower](https://github.com/vrrgithub1/ai-governance-control-tower) | Azure Databricks, Unity Catalog RLS/Column Masking, NIST AI RMF, SR 11-7 & EU AI Act telemetry |
 
